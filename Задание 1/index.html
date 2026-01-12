@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="menu">
+            <a href="index.html" class="menu__logo"><div class="menu__logo__text">КОФЕ ХАУС</div></a>
+            <ul class="menu__ul">
+                <li class="menu__li"><a href="#" class="menu__link">Главная</a></li>
+                <li class="menu__li"><a href="#story" class="menu__link">История</a></li>
+                <li class="menu__li"><a href="#blog" class="menu__link">Блог</a></li>
+                <li class="menu__li"><a href="#shop" class="menu__link">Магазин</a></li>
+                <li class="menu__li"><a href="#subscribe" class="menu__link">Подпишись</a></li>
+            </ul>
+        </nav>
+        <div class="motto">
+            <div class="motto__text">Найди время на чашку кофе</div>
+            <div class="line"></div>
+    </div>
+    </header>
+    <main>
+        <section class="story" id="story">
+            <h1>История</h1>
+            <div class="content">
+                <div class="story__img"></div>
+                <div class="story__text">
+                    <p class="story__lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Porttitor lacus luctus accumsan tortor posuere ac ut consequat semper. Aliquam id diam maecenas ultricies mi. Orci phasellus egestas tellus rutrum tellus pellentesque. Morbi tristique senectus et netus et. Ultrices dui sapien eget mi proin sed libero enim sed. Consequat ac felis donec et. Purus semper eget duis at tellus. Sed odio morbi quis commodo odio aenean sed. Urna molestie at elementum eu facilisis. Tellus elementum sagittis vitae et.</p>
+                </div>
+            </div>
+        </section>
+        <section class="blog" id="blog">
+            <h1>Блог</h1>
+            <div class="card__block">
+                <a href="#" class="card">
+                    <div class="card__title">Свежие новости</div>
+                    <div class="card__image"><img src="https://images.unsplash.com/photo-1455470956270-4cbb357f7052?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&q=80" alt="coffee-1"></div>
+                    <div class="card__text"><div class="card__lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean varius eget arcu quis cursus. Nunc id tortor imperdiet, vestibulum orci sed, gravida orci. Cras a enim ac elit eleifend euismod.</div></div>
+                </a>
+                <a href="#" class="card">
+                    <div class="card__title">Русские кофейные сети</div>
+                    <div class="card__image"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&q=80" alt="coffee-2"></div>
+                    <div class="card__text"><div class="card__lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean varius eget arcu quis cursus. Nunc id tortor imperdiet, vestibulum orci sed, gravida orci. Cras a enim ac elit eleifend euismod.</div></div>
+                </a>
+                <a href="#" class="card">
+                    <div class="card__title">Открытие кофейни в Ростове</div>
+                    <div class="card__image"><img src="https://images.unsplash.com/photo-1461988091159-192b6df7054f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2072&q=80" alt="coffee-3"></div>
+                    <div class="card__text"><div class="card__lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean varius eget arcu quis cursus. Nunc id tortor imperdiet, vestibulum orci sed, gravida orci. Cras a enim ac elit eleifend euismod.</div></div>
+                </a>
+            </div>
+        </section>
+        <section class="shop" id="shop">
+            <div class="shop__title">
+                <h1>Магазин</h1>
+            </div>
+            <div class="main__shop">
+                <div class="customer">
+                        <input type="text" id="first_name" name="first_name" class="input string" placeholder="Введите имя" maxlength="50" required>
+                        <input type="text" id="surname" name="surname" class="input string" placeholder="Введите фамилию" maxlength="50" required>
+                </div>
+                <div class="table">
+                    <div class="coffee__table">
+                        <div class="table__block">
+                            <div class="row">
+                                <div class="cell">
+                                    <input type="checkbox" id="espresso" name="coffee" value="" class="select" data-group="event">
+                                    <label for="espresso" class=""></label>
+                                </div>
+                                <div class="item__name cell">
+                                    Эспрессо
+                                </div>
+                                <div class="cell">
+                                    <input type="text" class="counter input" id="espresso__counter" placeholder="0" data-tag="espresso" data-group="event">
+                                </div>
+                            </div>
+                            <div class="size">
+                                <div class="size__title">Размер:</div>
+                                <div class="size__options">
+                                    <div class="cup__size"><input type="radio" name="espresso" id="espresso__small" value="80" data-name="маленький Эспрессо" data-group="event"><label for="espresso__small" class=""></label>
+                                        <div class="cup__size__text">
+                                            <p class="coffee__ml">250 ml</p>
+                                            <p class="price">80₽</p>
+                                        </div>
+                                    </div>
+                                    <div class="cup__size"><input type="radio" name="espresso" id="espresso__medium" value="120" data-name="средний Эспрессо" data-group="event"><label for="espresso__medium" class=""></label>
+                                        <div class="cup__size__text">
+                                            <p class="coffee__ml">350 ml</p>
+                                            <p class="price">120₽</p>
+                                        </div>
+                                    </div>
+                                    <div class="cup__size"><input type="radio" name="espresso" id="espresso__large" value="180" data-name="большой Эспрессо" data-group="event"><label for="espresso__large" class=""></label>
+                                        <div class="cup__size__text">
+                                            <p class="coffee__ml">450 ml</p>
+                                            <p class="price">180₽</p>
+                                        </div>
+                                    </div>    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="table__block">
+                            <div class="row">
+                                <div class="cell">
+                                    <input type="checkbox" id="americano" name="coffee" value="" class="select" data-group="event">
+                                    <label for="americano" class=""></label>
+                                </div>
+                                <div class="item__name cell">
+                                    Амерекано
+                                </div>
+                                <div class="cell">
+                                    <input type="text" class="counter input" id="americano__counter" placeholder="0" data-tag="americano" data-group="event">
+                                </div>
+                            </div>
+                            <div class="size">
+                                <div class="size__title">Размер:</div>
+                                <div class="size__options">
+                                    <div class="cup__size"><input type="radio" name="americano" id="americano__small" value="100" data-name="маленький Амерекано" data-group="event"><label for="americano__small" class=""></label>
+                                        <div class="cup__size__text">
+                                            <p class="coffee__ml">250 ml</p>
+                                            <p class="price">100₽</p>
+                                        </div>
+                                    </div>
+                                    <div class="cup__size"><input type="radio" name="americano" id="americano__medium" value="140" data-name="средний Амерекано" data-group="event"><label for="americano__medium" class=""></label>
+                                        <div class="cup__size__text">
+                                            <p class="coffee__ml">350 ml</p>
+                                            <p class="price">140₽</p>
+                                        </div>
+                                    </div>
+                                    <div class="cup__size"><input type="radio" name="americano" id="americano__large" value="200" data-name="большой Амерекано" data-group="event"><label for="americano__large" class=""></label>
+                                        <div class="cup__size__text">
+                                            <p class="coffee__ml">450 ml</p>
+                                            <p class="price">200₽</p>
+                                        </div>
+                                    </div>    
+                                </div>
+                            </div> 
+                        </div>
+                        <div class="table__block">
+                            <div class="row">
+                                <div class="cell">
+                                    <input type="checkbox" id="latte" name="coffee" value="" class="select" data-group="event">
+                                    <label for="latte" class=""></label>
+                                </div>
+                                <div class="item__name cell">
+                                    Латте
+                                </div>
+                                <div class="cell">
+                                    <input type="text" class="counter input" id="latte__counter" placeholder="0" data-tag="latte" data-group="event">
+                                </div>
+                            </div>
+                            <div class="size">
+                                <div class="size__title">Размер:</div>
+                                <div class="size__options">
+                                    <div class="cup__size"><input type="radio" name="latte" id="latte__small" value="140" data-name="маленький Латте" data-group="event"><label for="latte__small" class=""></label>
+                                        <div class="cup__size__text">
+                                            <p class="coffee__ml">250 ml</p>
+                                            <p class="price">140₽</p>
+                                        </div>
+                                    </div>
+                                    <div class="cup__size"><input type="radio" name="latte" id="latte__medium" value="180" data-name="средний Латте" data-group="event"><label for="latte__medium" class=""></label>
+                                        <div class="cup__size__text">
+                                            <p class="coffee__ml">350 ml</p>
+                                            <p class="price">180₽</p>
+                                        </div>
+                                    </div>
+                                    <div class="cup__size"><input type="radio" name="latte" id="latte__large" value="220" data-name="большой Латте" data-group="event"><label for="latte__large" class=""></label>
+                                        <div class="cup__size__text">
+                                            <p class="coffee__ml">450 ml</p>
+                                            <p class="price">220₽</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="table__block">
+                            <div class="row">
+                                <div class="cell">
+                                    <input type="checkbox" id="cappuccino" name="coffee" value="" class="select" data-group="event">
+                                    <label for="cappuccino" class=""></label>
+                                </div>
+                                <div class="item__name cell">
+                                    Капучино
+                                </div>
+                                <div class="cell">
+                                    <input type="text" class="counter input" id="cappuccino__counter" placeholder="0" data-tag="cappuccino" data-group="event">
+                                </div>
+                            </div>
+                            <div class="size">
+                                <div class="size__title">Размер:</div>
+                                <div class="size__options">
+                                    <div class="cup__size"><input type="radio" name="cappuccino" id="cappuccino__small" value="150" data-name="маленький Капучино" data-group="event"><label for="cappuccino__small" class=""></label>
+                                        <div class="cup__size__text">
+                                            <p class="coffee__ml">250 ml</p>
+                                            <p class="price">150₽</p>
+                                        </div>
+                                    </div>
+                                    <div class="cup__size"><input type="radio" name="cappuccino" id="cappuccino__medium" value="180" data-name="средний Капучино" data-group="event"><label for="cappuccino__medium" class=""></label>
+                                        <div class="cup__size__text">
+                                            <p class="coffee__ml">350 ml</p>
+                                            <p class="price">180₽</p>
+                                        </div>
+                                    </div>
+                                    <div class="cup__size"><input type="radio" name="cappuccino" id="cappuccino__large" value="220" data-name="большой Капучино" data-group="event"><label for="cappuccino__large" class=""></label>
+                                        <div class="cup__size__text">
+                                            <p class="coffee__ml">450 ml</p>
+                                            <p class="price">220₽</p>
+                                        </div>
+                                    </div>
+                                </div>    
+                            </div>
+                        </div>
+                    </div>
+                    <div class="food__table">
+                        <div class="table__block">
+                            <div class="row">
+                                <div class="cell">
+                                    <input type="checkbox" id="bagel" name="food" value="200" class="select" data-name="Ванильный пончик" data-group="event">
+                                    <label for="bagel" class=""></label>
+                                </div>
+                                <div class="item__name cell">
+                                    <p>Ванильный пончик</p>
+                                    <p class="price">200₽</p>
+                                </div>
+                                <div class="cell">
+                                    <input type="text" class="counter input" id="bagel__counter" placeholder="0" data-tag="bagel" data-group="event">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="table__block">
+                            <div class="row">
+                                <div class="cell">
+                                    <input type="checkbox" id="muffin" name="food" value="240" class="select" data-name="Ягодный маффин" data-group="event">
+                                    <label for="muffin" class=""></label>
+                                </div>
+                                <div class="item__name cell">
+                                    <p>Ягодный маффин</p>
+                                    <p class="price">240₽</p>
+                                </div>
+                                <div class="cell">
+                                    <input type="text" class="counter input" id="muffin__counter" placeholder="0" data-tag="muffin" data-group="event">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="table__block">
+                            <div class="row">
+                                <div class="cell">
+                                    <input type="checkbox" id="croissant" name="food" value="210" class="select" data-name="Круассан" data-group="event">
+                                    <label for="croissant" class=""></label>
+                                </div>
+                                <div class="item__name cell">
+                                    <p>Круассан</p>
+                                    <p class="price">210₽</p>
+                                </div>
+                                <div class="cell">
+                                    <input type="text" class="counter input" id="croissant__counter" placeholder="0" data-tag="croissant" data-group="event">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="table__block">
+                            <div class="row">
+                                <div class="cell">
+                                    <input type="checkbox" id="brownie" name="food" value="250" class="select" data-name="Шоколадный брауни" data-group="event">
+                                    <label for="brownie" class=""></label>
+                                </div>
+                                <div class="item__name cell">
+                                    <p>Шоколадный брауни</p>
+                                    <p class="price">250₽</p>
+                                </div>
+                                <div class="cell">
+                                    <input type="text" class="counter input" id="brownie__counter" placeholder="0" data-tag="brownie" data-group="event">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="result">Итого: 0₽</div>
+                <div class="buttons">
+                    <button type="submit" class="btn" id="order">Оформить заказ</button>
+                    <button type="reset" class="btn">Отменить всё</button>
+                </div>
+    </div>
+        </section>
+    </main>
+        <footer>
+            <div class="contact">
+                <form id="subscribe">
+                    <label for="email">
+                        <div class="form__title">Подпишись</div>
+                    </label>
+                    <input type="email" name="email" id="email" class="email" placeholder="Введите свою почту" required>
+                <button type="submit" class="btn" id="email__submit">Отправить</button>
+                </form>
+            </div>
+            <div class="copyright">© Созданно в 2026 году</div>
+        </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
